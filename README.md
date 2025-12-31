@@ -329,14 +329,6 @@ d:\Web\Zalo\
 - **DINOv3**: [Vision Transformer with Adapter](https://arxiv.org/abs/2305.18969)
 - **SORT Tracker**: [Simple Online and Realtime Tracking](https://arxiv.org/abs/1602.00763)
 
----
-
-## 📝 Notes
-
-- ✅ Code chuẩn bị sẵn sàng để submit cho Docker
-- ✅ Seed cố định (42) cho reproducibility
-- ✅ Đường dẫn tương đối cho dễ dàng di chuyển
-- ✅ JSON format tuân thủ BTC requirement
 - ✅ Notebook gồm 4 cells riêng biệt theo yêu cầu
 
 ---
